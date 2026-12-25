@@ -171,8 +171,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.power@2.0 \
     android.hardware.audio.common-util-v30 \
     android.hardware.audio.common@6.0-util-v30 \
-    audio.primary.mt8168 \
-    fireos.hardware.audio@6.0-impl \
+    audio.primary_amazon.mt8168 \
     libMtkOmxCore \
     libMtkOmxVdecEx \
     libMtkOmxVenc \
